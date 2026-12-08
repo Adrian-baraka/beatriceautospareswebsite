@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-canvas: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-obsidian: #0f1216;
+  --bg-slate: #171c22;
+  --text-primary: #111418;
+  --text-muted: #525b66;
+  --accent-copper: #c86a1b;
+  --accent-copper-hover: #a85512;
+  --accent-whatsapp: #16a34a;
+  --accent-whatsapp-hover: #15803d;
+  --border-subtle: #e2e5e9;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-obsidian: var(--bg-obsidian);
+  --color-slate-dark: var(--bg-slate);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-muted);
+  --color-copper: var(--accent-copper);
+  --color-copper-hover: var(--accent-copper-hover);
+  --color-whatsapp: var(--accent-whatsapp);
+  --color-whatsapp-hover: var(--accent-whatsapp-hover);
+  --color-line: var(--border-subtle);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
 }
